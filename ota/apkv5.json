@@ -1,0 +1,10 @@
+{
+    "packageName":  "com.xuper.destruclear",
+    "versionCode":  43823,
+    "versionName":  "4.35.41",
+    "minSdk":  24,
+    "url":  "https://raw.githubusercontent.com/jrodriguez2218/XuperDestruClear/main/releases/apkv5/43823/XuperDestruClear.apk",
+    "size":  33911960,
+    "sha256":  "e6ed567cd01e1492c1b66458720b91c40713a7be840671588ecdb35ea35067bc",
+    "notes":  "Primera version con actualizaciones automaticas desde GitHub."
+}
